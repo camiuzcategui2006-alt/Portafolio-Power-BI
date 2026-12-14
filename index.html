@@ -910,12 +910,15 @@
         </p>
         <div class="hero-buttons">
           <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
-          <!-- CAMBIAR: Link a LinkedIn
-          <a href="https://linkedin.com/in/camila-uzcategui-b53b551ab" target="_blank" class="btn btn-outline">LinkedIn</a>
-          -->
-          <!-- CAMBIAR: Link a CV (PDF) si lo tienes 
-          <a href="CV Camila Uzcátegui .pdf" class="btn btn-outline">Descargar CV</a>
-          -->
+          
+          <a href="https://linkedin.com/in/camila-uzcategui-b53b551ab"
+            target="_blank"
+            class="btn btn-outline">LinkedIn</a>
+
+          <a href="CV-Camila-Uzcategui.pdf"
+            target="_blank"
+            class="btn btn-outline">Descargar CV</a>
+
         </div>
       </div>
       <div>
@@ -1003,8 +1006,8 @@
             <ul class="course-list">
               <li><a href="https://www.datacamp.com/statement-of-accomplishment/course/918c5932c3f075adaad6f5da7fe5a13ec34a9ae4?raw=1" target="_blank">Introduction to Power BI | Datacamp | Oct 2026</a></li>
               <li><a href="https://www.datacamp.com/statement-of-accomplishment/course/31cc8e413a843474fa0ab30a62a76c59bc7a2e96?raw=1" target="_blank">Data Visualization in Power BI | Datacamp | Oct 2026</a></li>
-              <li><a href="https://www.datacamp.com/statement-of-accomplishment/course/dc307101f57c1fdf6e5e114017f71717a4d272e8?raw=1" target="_blank">Data Preparation in Power BI | Datacamp | Nov 2026</a></li>
               <li><a href="https://www.datacamp.com/statement-of-accomplishment/course/5d74bc3dc67544bb9267e27e17fb28af142dd408?raw=1" target="_blank">Data Modeling in Power BI | Datacamp | Oct 2026</a></li>
+              <li><a href="https://www.datacamp.com/statement-of-accomplishment/course/dc307101f57c1fdf6e5e114017f71717a4d272e8?raw=1" target="_blank">Data Preparation in Power BI | Datacamp | Nov 2026</a></li>
               <li><a href="https://www.datacamp.com/statement-of-accomplishment/course/322e46674e84eceb4ec0a6b9d23cb5e0077ab94c?raw=1" target="_blank">Case Study: Analyzing Customer Churn in Power BI| Datacamp | Dec 2026</a></li>
               <li><a href="https://www.datacamp.com/statement-of-accomplishment/course/4e8881dc21642f53384ae496de7dfbfb239c4b0e?raw=1" target="_blank">Introduction to DAX in Power BI| Datacamp | Dec 2026</a></li>
               <li><a href="https://www.datacamp.com/statement-of-accomplishment/track/90ab2c7ebede91faaac2f95ce86b82eb19fa851b?raw=1">Fundamentos de Power BI| Datacamp | Dec 2026</a></li>
@@ -1071,7 +1074,7 @@
   -->
 
   <!-- ========== PROYECTOS ========== -->
-    <section id="proyectos">
+  <section id="proyectos">
     <div class="container">
       <h2 class="section-title">Proyectos</h2>
 
@@ -1121,7 +1124,7 @@
                     <div class="screenshots">
 
                         <div class="screenshot" onclick="openLightbox(this)">
-                            <img src="imagenes/Captura1x.png" alt="Análisis de producción">
+                            <img src="Captura1x.png" alt="Análisis de producción">
                             <span>Captura 1 - Análisis de producción</span>
                         </div>
 
@@ -1241,6 +1244,9 @@
               </article>
 
           </div>
+          </div>
+        </div>
+        <!-- EMPIEZA POWER BI -->
 
                 <div class="project-category" id="powerbi-projects">
           <h3 class="category-title">Proyectos de Power BI</h3>
@@ -1252,63 +1258,106 @@
               <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="powerbi-project-2" id="powerbi-tab-2" data-tab="powerbi-project-2">
                 Proyecto 2
               </button>
+              <button class="tab-button active" type="button" role="tab" aria-selected="true" aria-controls="powerbi-project-1" id="powerbi-tab-1" data-tab="powerbi-project-1">
+                Proyecto 3
+              </button>
+              <button class="tab-button active" type="button" role="tab" aria-selected="true" aria-controls="powerbi-project-1" id="powerbi-tab-1" data-tab="powerbi-project-1">
+                Proyecto 4
+              </button>
+              <button class="tab-button active" type="button" role="tab" aria-selected="true" aria-controls="powerbi-project-1" id="powerbi-tab-1" data-tab="powerbi-project-1">
+                Proyecto 5
+              </button>
+              <button class="tab-button active" type="button" role="tab" aria-selected="true" aria-controls="powerbi-project-1" id="powerbi-tab-1" data-tab="powerbi-project-1">
+                Proyecto 6
+              </button>
+              <button class="tab-button active" type="button" role="tab" aria-selected="true" aria-controls="powerbi-project-1" id="powerbi-tab-1" data-tab="powerbi-project-1">
+                Proyecto 7
+              </button>
             </div>
 
-            <div class="tab-panel active" id="powerbi-project-1" role="tabpanel" aria-labelledby="powerbi-tab-1">
-              <article class="project-card">
+            
+        <div class="tab-panel active" id="powerbi-project-1" role="tabpanel" aria-labelledby="powerbi-tab-1">
+
+            <article class="project-card">
+
                 <div class="project-header">
-                  <h3>Análisis de Ventas Retail 2024</h3>
-                  <div class="project-meta">
-                    <span class="tag">Power BI</span>
-                    <span class="tag">DAX</span>
-                    <span class="tag">Power Query</span>
-                    <span class="tag">Modelado</span>
-                  </div>
-                  <p class="project-desc">
-                    Dashboard interactivo para analizar el desempeño de ventas de una cadena retail. 
-                    Incluye KPIs de ingresos, unidades vendidas, margen y comparativas por región, 
-                    categoría y periodo.
-                  </p>
-                  <ul class="project-insights">
-                    <li>Identificación de las 3 regiones con mayor crecimiento interanual</li>
-                    <li>Análisis de estacionalidad y productos top por categoría</li>
-                    <li>Modelo de datos en estrella con 5 tablas de hechos y dimensiones</li>
-                  </ul>
+
+                    <h3>Análisis de Pedidos y Entregas</h3>
+
+                    <div class="project-meta">
+                        <span class="tag">Power BI</span>
+                        <span class="tag">DAX</span>
+                        <span class="tag">Dashboard</span>
+                        <span class="tag">Análisis de datos</span>
+                    </div>
+
+                    <p class="project-desc">
+                        Dashboard interactivo desarrollado en Power BI para analizar
+                        el desempeño comercial y operativo de Metalúrgica Andina S.A.
+                        mediante el seguimiento de ingresos, márgenes, pedidos y
+                        cumplimiento de entregas. Permite visualizar indicadores clave
+                        y evaluar el comportamiento de los ingresos a lo largo del tiempo.
+                    </p>
+
+                    <ul class="project-insights">
+                        <li>Seguimiento de indicadores clave: ingresos totales, margen, cantidad de pedidos y promedio de días de desviación.</li>
+
+                        <li>Análisis de la evolución mensual de los ingresos para identificar variaciones en el desempeño comercial.</li>
+
+                        <li>Visualización del estado de las entregas para evaluar el cumplimiento de los pedidos.</li>
+
+                        <li>Integración de indicadores y visualizaciones en un dashboard para facilitar el análisis y la toma de decisiones.</li>
+                    </ul>
+
                 </div>
 
                 <div class="project-body">
-                  <div class="screenshots">
-                    <div class="screenshot" onclick="openLightbox(this)">
-                      <img alt="Vista general del dashboard de ventas" />
-                      <span>Captura 1 – Vista general</span>
-                    </div>
-                    <div class="screenshot" onclick="openLightbox(this)">
-                      <img alt="Análisis de ventas por región" />
-                      <span>Captura 2 – Análisis por región</span>
-                    </div>
-                  </div>
 
-                  <div class="project-actions">
-                    <!-- CAMBIAR: Link de visualización del dashboard en Power BI Service -->
-                    <a href="https://app.powerbi.com/view?r=TU_CODIGO_AQUI" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
-                       class="btn btn-primary">
-                      Ver Dashboard Interactivo
-                    </a>
-                    <!-- CAMBIAR: Link de descarga del archivo .pbix -->
-                    <a href="https://drive.google.com/tu-enlace-aqui" class="btn btn-outline">Descargar .pbix</a>
-                  </div>
+                    <div class="screenshots">
 
-                  <p class="publish-note">
-                    <!-- CAMBIAR: Explicación de Publish to Web si deseas dar más contexto -->
-                    <strong>Publish to Web:</strong> Este dashboard fue publicado con la función 
-                    “Publish to Web” de Power BI Service. Cualquier persona puede abrirlo e 
-                    interactuar sin necesidad de licencia.
-                  </p>
+                        <div class="screenshot" onclick="openLightbox(this)">
+                            <img src="D1PB.png" alt="Dashboard de análisis de pedidos y entregas de Metalúrgica Andina">
+                            <span>Captura 1 - Dashboard general de pedidos y entregas</span>
+                        </div>
+
+                    </div>
+
+                    <div class="project-actions">
+
+                        <!-- Enlace para visualizar el informe de Power BI -->
+                        <a href="https://app.powerbi.com/links/gpJqHL8N5B?ctid=9f119962-8c62-431c-a8ef-e7e0a42d11fc&amp;pbi_source=linkShare"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="btn btn-primary">
+                            Ver Dashboard Interactivo
+                        </a>
+
+                        <!-- Enlace para acceder al archivo PBIX -->
+                         <a href="https://estudusfqedu-my.sharepoint.com/:u:/r/personal/cuzcateguib_estud_usfq_edu_ec/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcuzcateguib%5Festud%5Fusfq%5Fedu%5Fec%2FDocuments%2FPortafolio%5FIIN2002%5FCUzc%C3%A1tegui%5FFall%5F202610%2FProyectos%2FPower%20BI%2FD1%2DMA%2D6M%20Pedidos%20y%20Entregas%2DCUzc%C3%A1tegui%2Epbix&parent=%2Fpersonal%2Fcuzcateguib%5Festud%5Fusfq%5Fedu%5Fec%2FDocuments%2FPortafolio%5FIIN2002%5FCUzc%C3%A1tegui%5FFall%5F202610%2FProyectos%2FPower%20BI&share=cQrBKT3QX%2DSXRos298DPAxZUEgUDwAhs3wPRiUJwiZqw5NrF3g&download=1"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="btn btn-outline">
+                            Descargar archivo .pbix
+                        </a>
+                                                
+
+                    </div>
+
+                    <p class="publish-note">
+                        <strong>Proyecto aplicado:</strong>
+                        Desarrollo de un dashboard en Power BI para Metalúrgica
+                        Andina S.A., enfocado en el análisis de pedidos, ingresos,
+                        márgenes y cumplimiento de entregas. La herramienta permite
+                        centralizar indicadores relevantes y facilitar el seguimiento
+                        del desempeño operativo y comercial.
+                    </p>
+
                 </div>
-              </article>
-            </div>
+
+            </article>
+
+        </div>
+
 
             <div class="tab-panel" id="powerbi-project-2" role="tabpanel" aria-labelledby="powerbi-tab-2">
               <article class="project-card">
@@ -1380,17 +1429,17 @@
         <div class="contact-card">
           <div class="icon">✉️</div>
           <h4>Email</h4>
-          <a href="mailto:john.doe@email.com">john.doe@email.com</a>
+          <a href="mailto:cami.uzcategui2006@gmail.com">cami.uzcategui2006@gmail.com</a>
         </div>
         <div class="contact-card">
           <div class="icon">💼</div>
           <h4>LinkedIn</h4>
-          <a href="https://linkedin.com/in/sescobarherrera" target="_blank">linkedin.com</a>
+          <a href="https://linkedin.com/in/camila-uzcategui-b53b551ab" target="_blank">linkedin.com</a>
         </div>
         <div class="contact-card">
           <div class="icon">📍</div>
           <h4>Ubicación</h4>
-          <span>Ciudad, Ecuador</span>
+          <span>Tumbaco, Ecuador</span>
         </div>
       </div>
     </div>
@@ -1399,9 +1448,9 @@
   <!-- ========== FOOTER ========== -->
   <footer>
     <div class="container">
-      <p>© 2026 John Doe · Portafolio de Analista de Datos</p>
+      <p>© 2026 Camila Uzcátegui · Portafolio de Analítica y Power BI</p>
       <p style="margin-top: 6px; font-size: 0.85rem;">
-        Desarrollado con HTML, CSS y JavaScript por Enrique Escobar
+        Desarrollado con HTML, CSS y JavaScript por Camila Uzcátegui
       </p>
     </div>
   </footer>
